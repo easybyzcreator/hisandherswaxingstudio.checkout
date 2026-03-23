@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cinzel Decorative", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-black: #000000;
+  --color-brand-white: #FFFFFF;
+  --color-brand-gray: #F5F5F5;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-white text-brand-black font-sans;
+  }
+
+  h1, h2, h3 {
+    @apply font-display font-bold;
+  }
+}
+
+.cinzel-bold {
+  font-family: 'Cinzel Decorative', serif;
+  font-weight: 700;
+}
+
+/* Custom styles for the "paper" look */
+.receipt-border {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.grid-line {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
